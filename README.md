@@ -1,7 +1,7 @@
 # Hey, I'm Shivani Singh 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;Java+Developer;DSA+%26+Problem+Solving;Exploring+AI+%26+Cloud+Technologies" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;DSA+%26+Problem+Solving;Exploring+AI+%26+Cloud+Technologies" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0077B6&height=220&section=header&text=Shivani%20Singh&fontSize=42&fontColor=ffffff" width="100%" />
@@ -34,7 +34,7 @@
 
 ### Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,hibernate" />
+  <img src="https://skillicons.dev/icons?i=flask" />
 </p>
 
 ### Databases
@@ -71,7 +71,7 @@
 ## 🚀 Featured Projects
 
 - **ResuMatch AI** – AI-powered resume analyzer that evaluates resumes against job descriptions.
-- **Signal-IQ** – Intelligent traffic management system using computer vision and adaptive traffic signals.
+- **Smart Traffic Management** – Intelligent traffic management system using computer vision and adaptive traffic signals.
 
 ---
 
